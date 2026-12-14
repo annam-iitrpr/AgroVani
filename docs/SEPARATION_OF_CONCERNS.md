@@ -85,7 +85,7 @@ There are no TypeScript DTOs or a shared runtime validation package today. `zod`
 - `.gitignore`: ignored dependencies, environment files, build output, Python caches, and artifacts.
 - `.env.example`: application environment contract for APIs, databases, maps, payments, AI, and realtime services.
 - `.env`: local environment file; ignored and secret-bearing, never move into source control or documentation.
-- `requirements.txt`: Python aggregate requirements, currently includes `services/yield-model/requirements.txt`.
+- `requirements.txt`: flat Python dependency list for repository builds; keep service-specific pins in each service's own requirements file.
 - `memory/.gitkeep`: empty repository memory placeholder; not application runtime state.
 
 ### Shared/cross-cutting concerns

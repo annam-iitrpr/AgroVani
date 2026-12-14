@@ -1,5 +1,6 @@
-# Yield model service dependencies
--r services/yield-model/requirements.txt
+# Yield model service dependencies not shared with the matching engine
+flask==3.0.3
+gunicorn==22.0.0
 
 # Agricultural logistics matching engine
 numpy>=2,<3
